@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{# 1. Override the title for the main page #}
+{% block page_title %}Zepster | Fast Delivery in Minutes!{% endblock page_title %}
+
+{# 2. Use the correct block name (main_content) #}
+{% block main_content %}
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Fast Delivery in <span class="highlight">10 Minutes!</span></h1>
+        <p>Welcome to Zepster. Get groceries, snacks, and essentials delivered right to your door, ultra-fast.</p>
+        <a href="{{ url_for('register') }}" class="btn btn-primary">Start Shopping Now</a>
+    </div>
+    <div class="hero-image">
+        <!-- Placeholder for illustration -->
+        🚀
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="page-header">
+        <h2>Why Choose Zepster?</h2>
+        <p class="subtitle">We are redefining convenience with speed and quality.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>⚡ Speed</h3>
+            <p>We leverage 'dark stores' and optimized logistics to guarantee delivery times that beat the competition.
+            </p>
+        </div>
+        <div class="feature-card">
+            <h3>🍎 Variety</h3>
+            <p>From fresh produce to cleaning supplies, our curated catalog meets all your immediate needs.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🛡️ Reliability</h3>
+            <p>Track your order in real-time and trust our dedicated fleet for professional service every time.</p>
+        </div>
+    </div>
+</section>
+
+{% endblock main_content %}

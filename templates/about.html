@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{# 1. Override the title in the head section #}
+{% block page_title %}About Zepster | {{ super() }}{% endblock page_title %}
+
+{# 2. Use the correct block name defined in base.html #}
+{% block main_content %}
+
+<div class="page-header">
+    <h1>About Us</h1>
+    <p class="subtitle">Revolutionizing the way you get your essentials.</p>
+</div>
+
+<section class="container" style="max-width: 800px; margin: 0 auto;">
+    <div class="feature-card" style="margin-bottom: 30px;">
+        <h3>Our Mission</h3>
+        <p>
+            Zepster is a <strong>fast-delivery service</strong> inspired by the concept of <strong>quick commerce
+                (Q-commerce)</strong>. We believe that convenience shouldn't come at the cost of speed. Our mission is
+            to provide you with your daily needs—from groceries to household items—delivered to your doorstep in
+            minutes, not hours.
+        </p>
+    </div>
+
+    <div class="feature-card">
+        <h3>The Zepster Difference</h3>
+        <ul style="padding-left: 20px; margin-top: 15px;">
+            <li style="margin-bottom: 10px;"><strong>Ultra-Fast Delivery:</strong> Aiming for delivery within 10-20
+                minutes.</li>
+            <li style="margin-bottom: 10px;"><strong>Dark Stores:</strong> We utilize strategically located dark stores
+                to ensure proximity.</li>
+            <li style="margin-bottom: 10px;"><strong>Seamless Experience:</strong> A simple, intuitive app designed for
+                quick ordering.</li>
+        </ul>
+    </div>
+</section>
+
+{% endblock main_content %}
